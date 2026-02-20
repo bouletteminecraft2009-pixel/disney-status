@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gestion Disneyland</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+    <h1>Gestion Attractions</h1>
+
+    <div class="attraction">
+        <h3>Space Mountain</h3>
+        <button onclick="updateStatus('Space Mountain','open')">🟢 Ouvert</button>
+        <button onclick="updateStatus('Space Mountain','closed')">🔴 Fermé</button>
+        <button onclick="updateStatus('Space Mountain','dev')">🟡 Dev</button>
+    </div>
+
+    <div class="attraction">
+        <h3>Big Thunder Mountain</h3>
+        <button onclick="updateStatus('Big Thunder Mountain','open')">🟢 Ouvert</button>
+        <button onclick="updateStatus('Big Thunder Mountain','closed')">🔴 Fermé</button>
+        <button onclick="updateStatus('Big Thunder Mountain','dev')">🟡 Dev</button>
+    </div>
+
+    <div class="attraction">
+        <h3>Pirates of the Caribbean</h3>
+        <button onclick="updateStatus('Pirates of the Caribbean','open')">🟢 Ouvert</button>
+        <button onclick="updateStatus('Pirates of the Caribbean','closed')">🔴 Fermé</button>
+        <button onclick="updateStatus('Pirates of the Caribbean','dev')">🟡 Dev</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
